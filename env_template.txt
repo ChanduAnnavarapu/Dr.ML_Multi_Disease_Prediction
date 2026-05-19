@@ -1,0 +1,19 @@
+PROJECT_ROOT="absolute_path"
+
+#log path
+LOG_PATH="${PROJECT_ROOT}\logs\app.log"
+
+#dataset path
+DIABETES_DATASET_PATH="${PROJECT_ROOT}\dataset\diabetes.csv"
+HEART_DATASET_PATH="${PROJECT_ROOT}\dataset\heart.csv"
+
+#model path
+DIABETES_MODEL_PATH="${PROJECT_ROOT}\model_dir\model.pkl"
+HEART_MODEL_PATH="${PROJECT_ROOT}\model_dir\model.pkl"
+
+#target columns
+DIABETES_TARGET_COLUMN="Outcome"
+HEART_TARGET_COLUMN="target"
+
+#API_URL
+API_URL="http://localhost:8000/predict"
